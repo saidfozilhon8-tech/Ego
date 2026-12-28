@@ -1,0 +1,9 @@
+{
+  "appId": "com.egodiplomacy.game",
+  "appName": "Эгодипломатия 2.0",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}

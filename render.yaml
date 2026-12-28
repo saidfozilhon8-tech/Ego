@@ -1,0 +1,7 @@
+# Бесплатный сервер на Render.com: New → Blueprint → выберите этот репозиторий.
+services:
+  - type: web
+    name: egodiplomacy
+    runtime: docker
+    plan: free
+    healthCheckPath: /health

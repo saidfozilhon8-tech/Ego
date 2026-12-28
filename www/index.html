@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Эгодипломатия 2.0</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="game"></div>
+<header class="plate" id="top">
+  <div class="row">
+    <div><b id="country"></b><span><i id="money"></i> · <span id="flow"></span></span></div>
+    <div id="speed"><button data-speed="0" aria-label="Пауза">❚❚</button><button data-speed="1" aria-label="Обычная скорость">▶</button><button data-speed="4" aria-label="Быстро">▶▶</button></div>
+  </div>
+  <div class="row small"><span id="date"></span><span id="stats"></span></div>
+</header>
+<div id="hint" class="plate"></div>
+<div id="zoom"><button id="zoom-in" aria-label="Приблизить">+</button><button id="zoom-out" aria-label="Отдалить">−</button></div>
+<section id="action" class="plate" hidden>
+  <div id="action-text"></div>
+  <div class="row"><button id="action-ok">Построить</button><button id="action-alt" hidden>Другой путь</button><button id="action-cancel">Отмена</button></div>
+</section>
+<section id="panel" class="plate" hidden>
+  <div class="row"><b id="panel-title"></b><button id="panel-close" aria-label="Закрыть">×</button></div>
+  <div id="panel-tabs"></div>
+  <div id="panel-body"></div>
+</section>
+<nav id="tools">
+  <button data-open="build">Стройка</button>
+  <button data-open="road">Дорога</button>
+  <button data-open="economy">Казна</button>
+  <button data-open="army">Армия</button>
+  <button data-open="world">Мир</button>
+  <button data-open="menu" aria-label="Меню">☰</button>
+</nav>
+<div id="toasts"></div>
+<div id="banner" hidden></div>
+<div id="title">
+  <canvas id="title-bg"></canvas>
+  <div id="title-inner">
+    <div id="logo"><small>стратегия</small><b>ЭГО<span>ДИПЛОМАТИЯ</span></b><i>2.0</i></div>
+    <div id="tagline">Заработок · Армия · Сильная держава</div>
+    <div id="title-status"><span class="spin"></span>Создаём мир…</div>
+    <div id="title-buttons" hidden>
+      <button id="title-play" class="big">Играть</button>
+      <button id="title-new">Новая игра</button>
+      <button id="title-online">Онлайн и друзья</button>
+      <button id="title-settings">Настройки</button>
+    </div>
+  </div>
+</div>
+<div id="error" hidden></div>
+<script src="vendor/phaser.min.js"></script>
+<script src="js/title.js"></script>
+<script src="js/config.js"></script>
+<script src="js/random.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/world.js"></script>
+<script src="js/art.js"></script>
+<script src="js/buildings-art.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/tech.js"></script>
+<script src="js/diplo.js"></script>
+<script src="js/war.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/net.js"></script>
+<script src="js/camera.js"></script>
+<script src="js/input.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
